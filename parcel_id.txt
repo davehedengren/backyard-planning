@@ -1,0 +1,10 @@
+Parcel ID  -  40:238:0001
+Serial:	40:238:0001
+Owner:	HEDENGREN, DAVID (ET AL)
+Address:	814 E OSMOND LN, PROVO, UT 84604
+Subdivision:	GEORGE OSMOND ESTATES PUD, PLAT D
+Acreage:	1.302
+Value:	$2,476,600
+Tax District:	110 - PROVO CITY
+Detail:	Property Information
+Aerial Image:	View EagleView Aerial Image
